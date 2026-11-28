@@ -1,7 +1,7 @@
 {
   "name": "versecue",
   "productName": "VerseCue",
-  "version": "0.6.12",
+  "version": "0.6.13",
   "private": true,
   "license": "MIT",
   "description": "Local Scripture reference companion for Immanuel Fellowship Church",

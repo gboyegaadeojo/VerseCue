@@ -2,13 +2,13 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.5",
   "version": 1,
-  "serialNumber": "urn:uuid:363a708b-602d-5592-9de6-8305b8a7d2e7",
+  "serialNumber": "urn:uuid:c9996469-7560-5c06-8c01-a677b6e3abf8",
   "metadata": {
     "component": {
       "type": "application",
       "bom-ref": "versecue",
       "name": "VerseCue",
-      "version": "0.6.12",
+      "version": "0.6.13",
       "licenses": [
         {
           "expression": "LicenseRef-VerseCue-Private"
@@ -18,11 +18,11 @@
     "properties": [
       {
         "name": "versecue:lockfileSha256",
-        "value": "6b59cea168be6b88d75fdec25ecd1fa260e9018f110b583e31051db3d1f11f14"
+        "value": "13bc42cc40fa4bdc81a9db538f9ce6afa83e7f51ae38d5e03938accd3c6522fe"
       },
       {
         "name": "versecue:inventoryApplicationVersion",
-        "value": "0.6.12"
+        "value": "0.6.13"
       },
       {
         "name": "versecue:limits",
