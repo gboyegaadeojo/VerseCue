@@ -39,7 +39,7 @@ Checksums and older versions are on the [releases page](https://github.com/gboye
 - **Mac disk image:** open the **.dmg** and drag **VerseCue** onto **Applications**.
 - **Mac ZIP:** extract the ZIP and move **VerseCue.app** to Applications.
 
-The app isn't signed by a registered publisher yet. Windows may show a SmartScreen warning: choose **More info > Run anyway**. On a Mac, right-click VerseCue and choose **Open** the first time.
+The app isn't signed by a registered publisher yet. Windows may show a SmartScreen warning: choose **More info > Run anyway**. On a Mac, right-click VerseCue and choose **Open** the first time. On recent macOS versions, if that only offers to move it to the Bin, open **System Settings > Privacy & Security**, scroll down and click **Open Anyway**.
 
 To remove VerseCue or go back to an earlier version, see [rollback and removal](docs/125-rollback-and-uninstall.md).
 
@@ -150,7 +150,7 @@ Audio is processed on your computer and isn't saved. Temporary recognition files
 ## Current limits
 
 - Real-world accuracy across many preachers, accents and rooms is still being measured. Treat Auto as supervised until you have tested it in your own setting. To measure it on your own sermons, a recording labeller (`npm run label`, from source) lets someone mark each reference by ear; the labels then score VerseCue's automatic sends ([how it works](docs/157-recording-labeller.md)).
-- Opening passages in ProPresenter's Bible view (Prepare for volunteer) is verified on Windows. The Mac version is being verified.
+- Opening passages in ProPresenter's Bible view (Prepare for volunteer) is verified on Windows. The Mac version is being verified. Its first step, **Settings > Advanced > Mac: inspect ProPresenter**, needs version 0.6.13 or later: earlier Mac versions wrongly said "The Mac Bible helper is not part of this copy of VerseCue".
 - Recognition speed depends on the computer. A graphics card makes it much faster.
 - Automatic sends use King James verse numbering. Other editions are reviewed by a person.
 
