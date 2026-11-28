@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "applicationVersion": "0.6.12",
+  "applicationVersion": "0.6.13",
   "lockfileHashNormalization": "UTF-8 with CRLF normalized to LF",
-  "lockfileSha256": "6b59cea168be6b88d75fdec25ecd1fa260e9018f110b583e31051db3d1f11f14",
+  "lockfileSha256": "13bc42cc40fa4bdc81a9db538f9ce6afa83e7f51ae38d5e03938accd3c6522fe",
   "components": [
     {
       "packagePath": "node_modules/@electron-internal/extract-zip",
