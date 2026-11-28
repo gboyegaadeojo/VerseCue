@@ -96,6 +96,7 @@ jobs:
         run: |
           APP_VERSION=$(node -p "require('./package.json').version")
           node scripts/test-workspace.cjs "dist/VerseCue-$APP_VERSION-darwin-${{ matrix.arch }}/VerseCue.app/Contents/MacOS/Electron"
+          node scripts/test-mac-helper-bundled.cjs "dist/VerseCue-$APP_VERSION-darwin-${{ matrix.arch }}/VerseCue.app/Contents/MacOS/Electron"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: VerseCue-mac-${{ matrix.label }}
