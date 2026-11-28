@@ -11,6 +11,7 @@ const fs=require('node:fs/promises');
 const {pathToFileURL}=require('node:url');
 const {Connector}=require('../core/connector.cjs');
 const {sameLocalPage}=require('../core/local-page.cjs');
+const {bibleHelperPath}=require('../core/helper-location.cjs');
 const {PreparedCatalog}=require('../core/prepared-catalog.cjs');
 const {SavedBibleWorkflow}=require('../core/saved-bible-workflow.cjs');
 const {NativeCopyLedger}=require('../core/native-copy-ledger.cjs');
@@ -114,8 +115,7 @@ async function bootstrap(){
   await fs.mkdir(app.getPath('userData'),{recursive:true});await speech.initializeScratch(path.join(app.getPath('userData'),'speech-scratch'));
   settingsFile=path.join(app.getPath('userData'),'settings.json');const loaded=await store.load(settingsFile);settings=loaded.settings;service.settingsRecoveryRequired=loaded.recovered;
   profiles=new Profiles(path.join(app.getPath('userData'),'profiles.json'));
-  const helperName=process.platform==='darwin'?'VerseCue.BibleBridge':'VerseCue.BibleBridge.exe';
-  const helper=app.isPackaged?path.join(process.resourcesPath,'native',helperName):path.join(__dirname,'../native/bin',helperName);macHelper=process.platform==='darwin'?helper:null;
+  const helper=bibleHelperPath({platform:process.platform,isPackaged:app.isPackaged,defaultApp:process.defaultApp,resourcesPath:process.resourcesPath,desktopDir:__dirname});macHelper=process.platform==='darwin'?helper:null;
   let helperExists=false;try{await fs.access(helper);helperExists=true;}catch{}
   preparation=new BiblePreparation({helper:helperExists?helper:null,persistent:true});
   preparationController=new PreparationController({service,connector,speech:{cancel:cancelAudio},cancelRecognition:()=>{resetSpeechStabilization();speech.interrupt();},preparation,getTranslation:()=>settings.translation});
